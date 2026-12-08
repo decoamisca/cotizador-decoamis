@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asesoría Directa y Contacto | Decoamis Flooring</title>
+  <meta name="description" content="Déjanos tus datos sin necesidad de usar la calculadora y recibe asesoría personalizada de Decoamis Flooring en Caracas y Miami." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Caveat:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/shared.css" />
+  <script src="assets/brand-data.js"></script>
+  <style>
+    .send-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .send-actions .btn-full {
+      grid-column: 1 / -1;
+    }
+    .confirm-box {
+      display: none;
+      margin-top: 20px;
+      padding: 18px 20px;
+      border-radius: 14px;
+      background: var(--success-bg);
+      border: 1px solid rgba(22, 121, 75, 0.28);
+      color: var(--deep);
+    }
+    .confirm-box.visible { display: block; }
+    .confirm-box h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      color: var(--success);
+    }
+    .confirm-box p {
+      margin: 0 0 10px;
+      font-size: 13.5px;
+      color: var(--text);
+    }
+    .confirm-summary {
+      background: #FFFFFF;
+      border: 1px solid rgba(22, 121, 75, 0.18);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 12.8px;
+      white-space: pre-line;
+      color: var(--deep);
+      margin-bottom: 12px;
+    }
+    .benefit-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .benefit-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .benefit-check {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--cyan-soft);
+      color: var(--purple);
+      font-weight: 700;
+      font-size: 12px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .error-msg {
+      display: none;
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: #FEF2F2;
+      border: 1px solid #FCA5A5;
+      color: #991B1B;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .error-msg.visible { display: block; }
+    @media (max-width: 640px) {
+      .send-actions { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== TOP NAVBAR ===== -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand-link" aria-label="Decoamis Flooring — Inicio">
+        <img data-brand-logo="positive" src="" alt="Decoamis — Revestimos tus ideas" class="brand-logo" />
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link" data-page="historia"><span class="nav-num">1</span> Historia</a>
+        <a href="productos.html" class="nav-link" data-page="productos"><span class="nav-num">2</span> Productos</a>
+        <a href="cotizador.html" class="nav-link" data-page="cotizador"><span class="nav-num">3</span> Calculadora</a>
+        <a href="contacto.html" class="nav-link" data-page="contacto"><span class="nav-num">4</span> Contacto</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <a href="cotizador.html" class="topbar-pill hide-sm">🧮 Ir a la Calculadora</a>
+        <a href="https://wa.me/17867494819" target="_blank" rel="noopener" class="topbar-pill wa">💬 WhatsApp</a>
+        <button type="button" class="nav-toggle" id="navToggleBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO BANNER ===== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <p class="hero-kicker">Atención Personalizada · Caracas &amp; Miami</p>
+        <h1>¿Prefieres que un <span>asesor te contacte</span>?</h1>
+        <p class="hero-sub">
+          Si no deseas llenar la calculadora en este momento, déjanos tus datos y el equipo comercial de Decoamis Flooring preparará tu propuesta, muestras o visita técnica directamente contigo.
+        </p>
+        <span class="hero-tagline">Te acompañamos de principio a fin</span>
+      </div>
+
+      <svg class="hero-seal" viewBox="0 0 120 120" aria-hidden="true">
+        <defs>
+          <path id="topArcContact" d="M 18,60 A 42,42 0 1,1 102,60" />
+        </defs>
+        <circle cx="60" cy="60" r="56" fill="none" stroke="#4AC1E0" stroke-width="2.5" stroke-dasharray="4 3" />
+        <circle cx="60" cy="60" r="48" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.28)" stroke-width="1.2" />
+        <text fill="#FFFFFF" font-size="8.5" font-weight="700" letter-spacing="1.6">
+          <textPath href="#topArcContact" startOffset="50%" text-anchor="middle">ASESORÍA DIRECTA</textPath>
+        </text>
+        <text x="60" y="61" text-anchor="middle" fill="#4AC1E0" font-size="14" font-weight="800">CCS</text>
+        <text x="60" y="77" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800">MIA</text>
+        <text x="60" y="92" text-anchor="middle" fill="#4AC1E0" font-size="9">★★★★★</text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Patrón geométrico D oficial -->
+  <div class="d-pattern-bar" aria-hidden="true">
+    <svg viewBox="0 0 1200 16" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <pattern id="decoPatternContact" x="0" y="0" width="120" height="16" patternUnits="userSpaceOnUse">
+          <path d="M4,2 H10 A6,6 0 0 1 10,14 H4 Z" fill="#4D4084" />
+          <path d="M24,14 V8 A6,6 0 0 1 36,8 V14 Z" fill="#B2B2B2" />
+          <path d="M44,2 H50 A6,6 0 0 1 50,14 H44 Z" fill="#4AC1E0" />
+          <path d="M64,2 V8 A6,6 0 0 0 76,8 V2 Z" fill="#B2B2B2" />
+          <path d="M84,2 H90 A6,6 0 0 1 90,14 H84 Z" fill="#2E1A46" />
+          <path d="M104,14 V8 A6,6 0 0 1 116,8 V14 Z" fill="#4AC1E0" />
+        </pattern>
+      </defs>
+      <rect width="1200" height="16" fill="url(#decoPatternContact)" />
+    </svg>
+  </div>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <main class="page-container">
+    <div class="landing-grid">
+      <!-- FORMULARIO DE CAPTACIÓN (Mismos campos de Sección 4 del Cotizador) -->
+      <section class="surface-card" aria-labelledby="leadFormTitle">
+        <div class="section-head" style="margin-bottom:20px;">
+          <p class="section-kicker">Solicitud Rápida · Sin Calculadora</p>
+          <h2 class="section-title" id="leadFormTitle" style="font-size:24px;">Déjanos tus datos de contacto</h2>
+          <p class="section-lead">
+            Completa estos datos básicos y elige si deseas enviarlos de inmediato por WhatsApp (Caracas o Miami) o por correo a nuestro equipo comercial.
+          </p>
+          <div class="brand-bar"></div>
+        </div>
+
+        <form id="leadForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="leadName">Nombre completo o Empresa *</label>
+              <input type="text" id="leadName" required placeholder="Ej. María González / Arq. Estudio" />
+            </div>
+            <div class="field">
+              <label for="leadPhone">Teléfono / WhatsApp *</label>
+              <input type="tel" id="leadPhone" required placeholder="Ej. +58 412 000 0000" />
+            </div>
+            <div class="field">
+              <label for="leadEmail">Correo electrónico</label>
+              <input type="email" id="leadEmail" placeholder="Ej. cliente@correo.com" />
+            </div>
+            <div class="field">
+              <label for="leadCity">Ciudad / Ubicación de obra</label>
+              <input type="text" id="leadCity" placeholder="Ej. Caracas, Venezuela / Miami, FL" />
+            </div>
+            <div class="field">
+              <label for="leadUseType">Tipo de espacio</label>
+              <select id="leadUseType">
+                <option value="Residencial">Residencial (Hogar / Terraza / Piscina)</option>
+                <option value="Comercial">Comercial / Corporativo / Hotel</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="leadProject">Nombre del proyecto <small>Opcional</small></label>
+              <input type="text" id="leadProject" placeholder="Ej. Remodelación Terraza Principal" />
+            </div>
+
+            <div class="field">
+              <label for="leadProduct">Producto o servicio de interés <small>Opcional</small></label>
+              <select id="leadProduct">
+                <option value="Piso Deck WPC Exterior">Piso Deck WPC Exterior (3D Embossed / Hollow / Co-Extrusión)</option>
+                <option value="Piso Vinil Click SPC Sanemma">Piso Vinil Click SPC (Colección Sanemma)</option>
+                <option value="Programa Preventa 45 Días ($89/m²)">Programa Preventa 45 Días Deck WPC ($89/m²)</option>
+                <option value="Grama Artificial">Grama Artificial (Residencial / Fútbol / Pádel)</option>
+                <option value="Alfombras Modulares">Alfombras Modulares (Carpet Tiles)</option>
+                <option value="Wall Panels y PVC">Wall Panels / Láminas PVC / Porcelanato / Follaje</option>
+                <option value="Proyecto Integral / Remodelación">Proyecto Integral / Construcción / Contenedor Consolidado</option>
+                <option value="Asesoría General">Aún estoy evaluando opciones — Necesito asesoría</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="leadArea">Metraje aproximado <small>Opcional</small></label>
+              <input type="text" id="leadArea" placeholder="Ej. 50 m² (o aún no lo he medido)" />
+            </div>
+
+            <div class="field full">
+              <label for="leadNotes">Comentarios o fecha estimada <small>Opcional</small></label>
+              <textarea id="leadNotes" placeholder="Cuéntanos brevemente tu idea, si necesitas visita técnica, muestras físicas o tarifa de distribuidor..."></textarea>
+            </div>
+          </div>
+
+          <div class="error-msg" id="leadError" role="alert"></div>
+
+          <div class="send-actions">
+            <button type="button" class="btn btn-primary" onclick="submitLead('wa_ccs')">
+              <span>💬</span> Enviar por WhatsApp Caracas
+            </button>
+            <button type="button" class="btn btn-cyan" onclick="submitLead('wa_mia')">
+              <span>💬</span> Enviar por WhatsApp Miami
+            </button>
+            <button type="button" class="btn btn-outline btn-full" onclick="submitLead('email')">
+              <span>✉️</span> Enviar solicitud por Correo (ventas@decoamis.com)
+            </button>
+          </div>
+        </form>
+
+        <div class="confirm-box" id="confirmBox" aria-live="polite">
+          <h3>✓ ¡Listo! Tu solicitud quedó preparada</h3>
+          <p id="confirmText">Se abrió tu canal de contacto seleccionado con los datos listos para enviar. También puedes copiar este resumen:</p>
+          <div class="confirm-summary" id="confirmSummary"></div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <button type="button" class="btn btn-outline btn-sm" onclick="copyLeadSummary()">📋 Copiar datos</button>
+            <a href="cotizador.html" class="btn btn-primary btn-sm">Ir a la Calculadora →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- COLUMNA DERECHA: OFICINAS ACTUALIZADAS Y BENEFICIOS -->
+      <aside>
+        <div class="office-card">
+          <h3>📍 Oficina Caracas</h3>
+          <p><strong>Grupo Decoamis, C.A.</strong> · RIF J-40796459-3</p>
+          <p>Av. Francisco de Miranda con Calle Madrid, C.C. Puerta del Este, Mezzanina, Local 20 (Delux Decoraciones), La California Norte, Caracas - Venezuela (1070)</p>
+          <p><strong>Teléfonos:</strong> +58 412 224 11 15 / +58 412 907 33 33</p>
+          <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:8px;">
+            <a href="https://wa.me/584122241115" target="_blank" rel="noopener" class="btn btn-outline btn-sm">WhatsApp +58 412 224 11 15</a>
+            <a href="https://wa.me/584129073333" target="_blank" rel="noopener" class="btn btn-outline btn-sm">WhatsApp +58 412 907 33 33</a>
+          </div>
+        </div>
+
+        <div class="office-card">
+          <h3>🌎 Oficina Miami &amp; Contacto</h3>
+          <p><strong>Decoamis Flooring LLC</strong></p>
+          <p>8532 NW 66th St, Miami, FL 33166</p>
+          <p><strong>WhatsApp:</strong> +1 786 749 4819</p>
+          <p><strong>Correo:</strong> ventas@decoamis.com</p>
+          <p><strong>Web &amp; Redes:</strong> www.decoamis.com · @decoamis_flooring</p>
+          <div style="margin-top:12px;">
+            <a href="https://wa.me/17867494819" target="_blank" rel="noopener" class="btn btn-cyan btn-sm" style="width:100%;">Escribir a WhatsApp Miami →</a>
+          </div>
+        </div>
+
+        <div class="office-card" style="background:var(--surface-soft);">
+          <h3 style="color:var(--deep);">¿Qué incluye nuestra asesoría?</h3>
+          <ul class="benefit-list">
+            <li><span class="benefit-check">✓</span><span>Cálculo profesional de metraje, desperdicio y accesorios oficiales.</span></li>
+            <li><span class="benefit-check">✓</span><span>Coordinación de muestras físicas en showroom o visita técnica.</span></li>
+            <li><span class="benefit-check">✓</span><span>Planes Preventa 45 Días ($89/m² en 3 cuotas sin intereses) y tarifas para distribuidores.</span></li>
+            <li><span class="benefit-check">✓</span><span>Importación de contenedores consolidados para obras y constructoras.</span></li>
+          </ul>
+          <div style="margin-top:16px;">
+            <a href="cotizador.html" class="btn btn-primary btn-sm" style="width:100%;">¿Prefieres calcular tú mismo? Ir a la Calculadora</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER OFICIAL ACTUALIZADO ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <img data-brand-logo="negative" src="" alt="Decoamis Flooring" class="footer-logo" />
+        <p style="font-size:12.8px; color:rgba(255,255,255,0.78); max-width:340px;">
+          Soluciones innovadoras y ecológicas en revestimientos de pisos y paredes para espacios residenciales y comerciales desde 2016.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Oficina Caracas</h4>
+        <p><strong>Grupo Decoamis, C.A.</strong> · RIF J-40796459-3</p>
+        <p>Av. Francisco de Miranda con Calle Madrid, C.C. Puerta del Este, Mezzanina, Local 20 (Delux Decoraciones), La California Norte, Caracas - Venezuela (1070)</p>
+        <p>Tel: +58 412 224 11 15 / +58 412 907 33 33</p>
+      </div>
+      <div class="footer-col">
+        <h4>Oficina Miami &amp; Contacto</h4>
+        <p><strong>Decoamis Flooring LLC</strong></p>
+        <p>8532 NW 66th St, Miami, FL 33166</p>
+        <p>WhatsApp: +1 786 749 4819 · ventas@decoamis.com</p>
+        <p>www.decoamis.com · @decoamis_flooring</p>
+      </div>
+    </div>
+    <div class="footer-nav-bar">
+      <span>© Decoamis Flooring · Revestimos tus ideas</span>
+      <div class="footer-links">
+        <a href="index.html">1. Historia</a>
+        <a href="productos.html">2. Productos</a>
+        <a href="cotizador.html">3. Calculadora</a>
+        <a href="contacto.html">4. Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    window.DECOAMIS_INIT_CHROME('contacto');
+
+    // Preseleccionar interés si viene desde la página de Productos
+    (function prefillInterest() {
+      const params = new URLSearchParams(window.location.search);
+      const interes = params.get('interes');
+      if (interes) {
+        const sel = document.getElementById('leadProduct');
+        for (const opt of sel.options) {
+          if (opt.value.toLowerCase().includes(interes.toLowerCase())) {
+            sel.value = opt.value;
+            break;
+          }
+        }
+      }
+    })();
+
+    let lastLeadMessage = '';
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2800);
+    }
+
+    function buildLeadPayload() {
+      const name = document.getElementById('leadName').value.trim();
+      const phone = document.getElementById('leadPhone').value.trim();
+      const email = document.getElementById('leadEmail').value.trim();
+      const city = document.getElementById('leadCity').value.trim();
+      const useType = document.getElementById('leadUseType').value;
+      const project = document.getElementById('leadProject').value.trim();
+      const product = document.getElementById('leadProduct').value;
+      const area = document.getElementById('leadArea').value.trim();
+      const notes = document.getElementById('leadNotes').value.trim();
+
+      const errEl = document.getElementById('leadError');
+      if (!name || (!phone && !email)) {
+        errEl.textContent = 'Por favor ingresa tu nombre completo (o empresa) y al menos un teléfono/WhatsApp o correo electrónico para poder contactarte.';
+        errEl.classList.add('visible');
+        return null;
+      }
+      errEl.classList.remove('visible');
+
+      const lines = [
+        'SOLICITUD DE ASESORÍA — DECOAMIS FLOORING',
+        `Nombre / Empresa: ${name}`,
+        phone ? `Teléfono / WhatsApp: ${phone}` : null,
+        email ? `Correo electrónico: ${email}` : null,
+        city ? `Ciudad / Ubicación de obra: ${city}` : null,
+        `Tipo de espacio: ${useType}`,
+        project ? `Nombre del proyecto: ${project}` : null,
+        `Producto de interés: ${product}`,
+        area ? `Metraje aproximado: ${area}` : null,
+        notes ? `Comentarios: ${notes}` : null,
+        '',
+        'Quedo atento(a) para recibir asesoría comercial de Decoamis Flooring.'
+      ].filter(v => v !== null);
+
+      return { name, project, text: lines.join('\n') };
+    }
+
+    function submitLead(channel) {
+      const payload = buildLeadPayload();
+      if (!payload) return;
+
+      lastLeadMessage = payload.text;
+      document.getElementById('confirmSummary').textContent = payload.text;
+      document.getElementById('confirmBox').classList.add('visible');
+
+      if (channel === 'wa_ccs') {
+        document.getElementById('confirmText').textContent = 'Se abrió WhatsApp Caracas (+58 412 224 11 15) con tus datos listos para enviar.';
+        window.open(`https://wa.me/584122241115?text=${encodeURIComponent(payload.text)}`, '_blank', 'noopener');
+      } else if (channel === 'wa_mia') {
+        document.getElementById('confirmText').textContent = 'Se abrió WhatsApp Miami (+1 786 749 4819) con tus datos listos para enviar.';
+        window.open(`https://wa.me/17867494819?text=${encodeURIComponent(payload.text)}`, '_blank', 'noopener');
+      } else if (channel === 'email') {
+        document.getElementById('confirmText').textContent = 'Se preparó tu correo hacia ventas@decoamis.com con tus datos completos.';
+        const subject = `Solicitud de asesoría Decoamis — ${payload.name}${payload.project ? ' (' + payload.project + ')' : ''}`;
+        window.location.href = `mailto:ventas@decoamis.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(payload.text)}`;
+      }
+    }
+
+    function copyLeadSummary() {
+      if (!lastLeadMessage) return;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(lastLeadMessage).then(() => showToast('Datos de contacto copiados al portapapeles'));
+      } else {
+        showToast('Selecciona y copia el resumen mostrado arriba');
+      }
+    }
+  </script>
+</body>
+</html>

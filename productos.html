@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Productos y Especificaciones | Decoamis Flooring</title>
+  <meta name="description" content="Conoce todos los productos de Decoamis Flooring: Pisos Deck WPC Exterior (3D Super Embossed, Hollow y Co-Extrusión), Pisos Vinil Click SPC Sanemma, accesorios, medidas, colores y líneas de importación." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Caveat:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/shared.css" />
+  <script src="assets/brand-data.js"></script>
+</head>
+<body>
+  <!-- ===== TOP NAVBAR ===== -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand-link" aria-label="Decoamis Flooring — Inicio">
+        <img data-brand-logo="positive" src="" alt="Decoamis — Revestimos tus ideas" class="brand-logo" />
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link" data-page="historia"><span class="nav-num">1</span> Historia</a>
+        <a href="productos.html" class="nav-link" data-page="productos"><span class="nav-num">2</span> Productos</a>
+        <a href="cotizador.html" class="nav-link" data-page="cotizador"><span class="nav-num">3</span> Calculadora</a>
+        <a href="contacto.html" class="nav-link" data-page="contacto"><span class="nav-num">4</span> Contacto</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <a href="cotizador.html" class="topbar-pill hide-sm">🧮 Cotizar ahora</a>
+        <a href="https://wa.me/17867494819" target="_blank" rel="noopener" class="topbar-pill wa">💬 WhatsApp</a>
+        <button type="button" class="nav-toggle" id="navToggleBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO BANNER ===== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <p class="hero-kicker">Catálogo Oficial · Fichas Técnicas, Formatos y Acabados</p>
+        <h1>Productos que <span>manejamos</span></h1>
+        <p class="hero-sub">
+          Explora la descripción completa, composición, tipos, medidas, formatos por caja, colores disponibles y accesorios de nuestras líneas de revestimientos para exteriores e interiores.
+        </p>
+        <span class="hero-tagline">Belleza, tecnología y durabilidad sin mantenimiento</span>
+        <div class="hero-cta-row">
+          <a href="#deck-wpc" class="btn btn-cyan">Deck WPC Exterior</a>
+          <a href="#vinil-spc" class="btn btn-outline-light">Vinil Click SPC Sanemma</a>
+          <a href="#otras-lineas" class="btn btn-outline-light">Otras Líneas de Importación</a>
+        </div>
+      </div>
+
+      <svg class="hero-seal" viewBox="0 0 120 120" aria-hidden="true">
+        <defs>
+          <path id="topArcProd" d="M 18,60 A 42,42 0 1,1 102,60" />
+        </defs>
+        <circle cx="60" cy="60" r="56" fill="none" stroke="#4AC1E0" stroke-width="2.5" stroke-dasharray="4 3" />
+        <circle cx="60" cy="60" r="48" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.28)" stroke-width="1.2" />
+        <text fill="#FFFFFF" font-size="8.5" font-weight="700" letter-spacing="1.8">
+          <textPath href="#topArcProd" startOffset="50%" text-anchor="middle">CATÁLOGO OFICIAL</textPath>
+        </text>
+        <text x="60" y="61" text-anchor="middle" fill="#4AC1E0" font-size="18" font-weight="800">WPC</text>
+        <text x="60" y="76" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700">&amp; SPC</text>
+        <text x="60" y="92" text-anchor="middle" fill="#4AC1E0" font-size="9">ISO · CE · SGS</text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Patrón geométrico D oficial -->
+  <div class="d-pattern-bar" aria-hidden="true">
+    <svg viewBox="0 0 1200 16" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <pattern id="decoPatternProd" x="0" y="0" width="120" height="16" patternUnits="userSpaceOnUse">
+          <path d="M4,2 H10 A6,6 0 0 1 10,14 H4 Z" fill="#4D4084" />
+          <path d="M24,14 V8 A6,6 0 0 1 36,8 V14 Z" fill="#B2B2B2" />
+          <path d="M44,2 H50 A6,6 0 0 1 50,14 H44 Z" fill="#4AC1E0" />
+          <path d="M64,2 V8 A6,6 0 0 0 76,8 V2 Z" fill="#B2B2B2" />
+          <path d="M84,2 H90 A6,6 0 0 1 90,14 H84 Z" fill="#2E1A46" />
+          <path d="M104,14 V8 A6,6 0 0 1 116,8 V14 Z" fill="#4AC1E0" />
+        </pattern>
+      </defs>
+      <rect width="1200" height="16" fill="url(#decoPatternProd)" />
+    </svg>
+  </div>
+
+  <main class="page-container">
+    <!-- Navegación rápida de secciones -->
+    <div class="cat-nav" role="navigation" aria-label="Categorías de productos">
+      <a href="#deck-wpc" class="cat-tab">🪵 Pisos Deck WPC Exterior</a>
+      <a href="#deck-colores" class="cat-tab">🎨 Paleta Deck WPC (7 colores)</a>
+      <a href="#vinil-spc" class="cat-tab">🏠 Vinil Click SPC Sanemma</a>
+      <a href="#spc-colores" class="cat-tab">🎨 Diseños Sanemma (5 tonos)</a>
+      <a href="#otras-lineas" class="cat-tab">📦 Portafolio de Importación</a>
+    </div>
+
+    <!-- ===================================================== -->
+    <!-- SECCIÓN 1: PISOS DECK WPC EXTERIOR                    -->
+    <!-- ===================================================== -->
+    <section class="section-block" id="deck-wpc">
+      <div class="product-banner">
+        <div class="product-banner-media">
+          <img src="assets/hero-deck-wpc.jpg" alt="Pisos Deck WPC Exterior Decoamis instalado en terraza y piscina" />
+        </div>
+        <div class="product-banner-body">
+          <p class="section-kicker" style="margin:0;">Exteriores · Terrazas · Piscinas · Fachadas</p>
+          <h2>Pisos Deck WPC Exterior</h2>
+          <p>
+            Revestimiento ecológico de compuesto madera-plástico (<em>Wood Plastic Composite</em>) que combina la calidez visual de la madera natural con la resistencia estructural del polietileno de alta densidad (HDPE). Se instala sobre entramado de durmientes con clips ocultos, sin necesidad de lijado, pintura ni barnices.
+          </p>
+
+          <div>
+            <div style="font-size:12px; font-weight:700; color:var(--deep);">Composición Técnica Oficial WPC</div>
+            <div class="composition-bar" aria-label="Composición 50% fibra de madera, 38% HDPE, 12% aditivos">
+              <div class="comp-wood"></div>
+              <div class="comp-hdpe"></div>
+              <div class="comp-add"></div>
+            </div>
+            <div class="comp-legend">
+              <span><i class="comp-dot" style="background:#8B5E3C;"></i><strong>50%</strong> Fibra madera álamo blanco</span>
+              <span><i class="comp-dot" style="background:var(--purple);"></i><strong>38%</strong> Resina HDPE alta densidad</span>
+              <span><i class="comp-dot" style="background:var(--cyan);"></i><strong>12%</strong> Aditivos UV, anti-edad y pigmento</span>
+            </div>
+          </div>
+
+          <div class="value-chips" style="margin-top:4px;">
+            <span class="chip">✓ 15 años Garantía Residencial</span>
+            <span class="chip cyan">✓ 10 años Garantía Comercial</span>
+            <span class="chip">✓ Anti-termitas y anti-moho</span>
+            <span class="chip">✓ ISO 9001 · CE · FSC · RoHS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Líneas Deck WPC -->
+      <div class="section-head" style="margin-top:28px;">
+        <p class="section-kicker">Tipos y Formatos Disponibles</p>
+        <h3 class="section-title" style="font-size:24px;">3 Líneas de Piso Deck WPC</h3>
+        <div class="brand-bar"></div>
+      </div>
+
+      <div class="grid-3">
+        <!-- Línea 1: 3D Super Embossed -->
+        <article class="line-card">
+          <div class="line-header">
+            <div>
+              <h3>3D Super Embossed</h3>
+              <p style="margin:3px 0 0; font-size:12.5px; color:var(--muted);">Veta de madera profunda 3D de alta naturalidad</p>
+            </div>
+            <span class="model-tag">Mod. 146H25</span>
+          </div>
+          <ul class="spec-list">
+            <li><span>Dimensiones tabla</span><strong>146 × 25 mm × 2.90 m</strong></li>
+            <li><span>Presentación / Caja</span><strong>4 piezas = 1.693 m²</strong></li>
+            <li><span>Caras / Textura</span><strong>1 cara 6 ranuras / 1 cara veta 3D</strong></li>
+            <li><span>Desperdicio sugerido</span><strong>10% por cortes</strong></li>
+            <li><span>Colores disponibles</span><strong>Teak (Teca) · Cream</strong></li>
+          </ul>
+          <div class="price-strip">
+            <div>
+              <div style="font-size:11px; color:var(--muted);">Lista Regular</div>
+              <div class="price-main">$110 / m²</div>
+            </div>
+            <span class="price-promo">Preventa 45d: $89/m²*</span>
+          </div>
+          <a href="cotizador.html?sys=deck&line=embossed" class="btn btn-primary btn-sm">Cotizar 3D Super Embossed →</a>
+        </article>
+
+        <!-- Línea 2: Hollow -->
+        <article class="line-card">
+          <div class="line-header">
+            <div>
+              <h3>Línea Hollow</h3>
+              <p style="margin:3px 0 0; font-size:12.5px; color:var(--muted);">Perfil aligerado de alta resistencia estructural</p>
+            </div>
+            <span class="model-tag">Mod. 140H25D</span>
+          </div>
+          <ul class="spec-list">
+            <li><span>Dimensiones tabla</span><strong>140 × 25 mm × 2.90 m</strong></li>
+            <li><span>Presentación / Caja</span><strong>4 piezas = 1.624 m²</strong></li>
+            <li><span>Caras / Textura</span><strong>8 ranuras / 6 ranuras (o liso)</strong></li>
+            <li><span>Ref. alternativa Gris</span><strong>145 × 20 mm × 2.90 m</strong></li>
+            <li><span>Colores disponibles</span><strong>Chocolate · Coffee · Gris</strong></li>
+          </ul>
+          <div class="price-strip">
+            <div>
+              <div style="font-size:11px; color:var(--muted);">Lista Regular</div>
+              <div class="price-main">$110 / m²</div>
+            </div>
+            <span class="price-promo">Preventa 45d: $89/m²*</span>
+          </div>
+          <a href="cotizador.html?sys=deck&line=hollow" class="btn btn-primary btn-sm">Cotizar Línea Hollow →</a>
+        </article>
+
+        <!-- Línea 3: Co-Extrusión Advance -->
+        <article class="line-card">
+          <div class="line-header">
+            <div>
+              <h3>Co-Extrusión Advance</h3>
+              <p style="margin:3px 0 0; font-size:12.5px; color:var(--muted);">Capa polímero exterior 360° ultra impermeable</p>
+            </div>
+            <span class="model-tag">Mod. 138H22</span>
+          </div>
+          <ul class="spec-list">
+            <li><span>Dimensiones tabla</span><strong>138 × 22 mm × 2.90 m</strong></li>
+            <li><span>Presentación / Caja</span><strong>4 piezas = 1.608 m²</strong></li>
+            <li><span>Protección exterior</span><strong>Escudo 360° anti-manchas/UV</strong></li>
+            <li><span>Caras / Textura</span><strong>Veta profunda / Liso cepillado</strong></li>
+            <li><span>Colores disponibles</span><strong>Ancient Wood · Light Walnut</strong></li>
+          </ul>
+          <div class="price-strip">
+            <div>
+              <div style="font-size:11px; color:var(--muted);">Precio Lista</div>
+              <div class="price-main">$115 / m²</div>
+            </div>
+            <span class="chip cyan" style="font-size:11.5px;">Tecnología 2da Gen.</span>
+          </div>
+          <a href="cotizador.html?sys=deck&line=coextrusion" class="btn btn-primary btn-sm">Cotizar Co-Extrusión →</a>
+        </article>
+      </div>
+      <p style="font-size:12px; color:var(--muted); margin:12px 0 0;">
+        *El Programa Preventa 45 Días ($89/m²) incluye ecosistema completo por m²: tablas WPC + 1 durmiente + 20 clips ocultos + 10 tornillos de acero inoxidable, pagadero en 3 cuotas sin intereses (40% / 30% / 30%). Precios en USD, no incluyen IVA.
+      </p>
+
+      <!-- Galería de Colores Deck WPC -->
+      <div class="section-head" id="deck-colores" style="margin-top:34px;">
+        <p class="section-kicker">Paleta Oficial Deck WPC</p>
+        <h3 class="section-title" style="font-size:24px;">Colores y Acabados Disponibles</h3>
+        <p class="section-lead">Haz clic en cualquier acabado para abrir la calculadora con ese color preseleccionado.</p>
+      </div>
+      <div class="swatch-gallery" id="deckSwatchesGrid"></div>
+
+      <!-- Accesorios Deck WPC -->
+      <div class="section-head" style="margin-top:34px;">
+        <p class="section-kicker">Ecosistema de Instalación</p>
+        <h3 class="section-title" style="font-size:22px;">Accesorios Oficiales para Deck WPC</h3>
+      </div>
+      <div class="table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Accesorio</th>
+              <th>Dimensiones / Presentación</th>
+              <th>Rendimiento / Uso</th>
+              <th class="num">Precio Ref. (USD)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Durmiente WPC (Hollow Joist)</strong></td>
+              <td>40 × 30 mm × 2.90 m</td>
+              <td>Base estructural (1 pza por m² · separación 35–40 cm)</td>
+              <td class="num"><strong>$12.00 / pza</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Perfil de Remate Edge Cover</strong></td>
+              <td>45 × 45 mm × 2.90 m (Grey, Coffee, Chocolate, Teak, Cream)</td>
+              <td>Terminación perimetral y escalones (Perímetro ÷ 2.90)</td>
+              <td class="num"><strong>$12.00 / pza</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Clips Plásticos con Tornillo Acero Inox.</strong></td>
+              <td>Caja de 100 unidades (cubre 5 m²) · Incluye clip de arranque</td>
+              <td>Fijación oculta entre tablas (20 clips / m²)</td>
+              <td class="num"><strong>$0.36 / und</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- SECCIÓN 2: PISOS VINIL CLICK SPC — SANEMMA            -->
+    <!-- ===================================================== -->
+    <section class="section-block" id="vinil-spc">
+      <div class="product-banner">
+        <div class="product-banner-media">
+          <img src="assets/hero-spc-interior.jpg" alt="Piso Vinil Click SPC Colección Sanemma instalado en interiores" />
+        </div>
+        <div class="product-banner-body">
+          <p class="section-kicker" style="margin:0;">Interiores · Residencial · Oficinas · Comercios</p>
+          <h2>Pisos Vinil Click SPC — Colección Sanemma</h2>
+          <p>
+            Piso rígido de núcleo mineral <em>Stone Plastic Composite</em> con sistema de encaje click flotante, 100% resistente al agua, humedad, manchas y rayaduras. Incluye capa protectora comercial de 0.5 mm y manta acústica integrada IXPE de 1.5 mm para máxima absorción de ruido y confort al caminar.
+          </p>
+
+          <ul class="spec-list" style="margin-top:4px;">
+            <li><span>Formato de la tabla</span><strong>1.220 mm × 230 mm</strong></li>
+            <li><span>Espesor total / Capa desgaste</span><strong>6.5 mm / 0.5 mm WL (Wear Layer)</strong></li>
+            <li><span>Base acústica integrada</span><strong>IXPE de 1.5 mm</strong></li>
+            <li><span>Presentación por caja</span><strong>8 piezas = 2.24 m²</strong></li>
+            <li><span>Instalación / Desperdicio</span><strong>Click rígido flotante · 8% cortes</strong></li>
+            <li><span>Precio Cliente Final</span><strong>$37.00 / m² (Tarifa distribuidor disponible)</strong></li>
+          </ul>
+
+          <div class="value-chips" style="margin-top:6px;">
+            <span class="chip">✓ 25 años Garantía Residencial</span>
+            <span class="chip cyan">✓ 12 años Garantía Comercial</span>
+            <span class="chip">✓ 100% Impermeable y Antibacterial</span>
+            <span class="chip">✓ CE · ISO 9001 · ISO 14001 · SGS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Galería de 5 diseños Sanemma SPC -->
+      <div class="section-head" id="spc-colores" style="margin-top:30px;">
+        <p class="section-kicker">Colección Sanemma SPC</p>
+        <h3 class="section-title" style="font-size:24px;">5 Diseños Disponibles</h3>
+        <p class="section-lead">Todos fabricados con materiales 100% reciclados, superficie antideslizante y textura de madera real.</p>
+      </div>
+      <div class="swatch-gallery" id="spcSwatchesGrid"></div>
+
+      <!-- Accesorios Oficiales SPC -->
+      <div class="section-head" style="margin-top:34px;">
+        <p class="section-kicker">Remates y Terminaciones</p>
+        <h3 class="section-title" style="font-size:22px;">Tarifario Oficial de Accesorios Sanemma SPC</h3>
+      </div>
+      <div class="table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Accesorio Sanemma SPC</th>
+              <th>Dimensiones</th>
+              <th>Aplicación / Fórmula sugerida</th>
+              <th class="num">Precio Unit. (USD)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Rodapié Sanemma</strong></td>
+              <td>2.400 × 80 × 12 mm</td>
+              <td>Remate perimetral contra pared (Perímetro ÷ 2.40)</td>
+              <td class="num"><strong>$15.71 / und</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Perfil T de Transición</strong></td>
+              <td>2.400 × 45 × 7 mm</td>
+              <td>Unión limpia entre ambientes al mismo nivel</td>
+              <td class="num"><strong>$14.29 / und</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Perfil Reductor de Desnivel</strong></td>
+              <td>2.400 × 45 × 8 mm</td>
+              <td>Transición hacia superficies de menor altura</td>
+              <td class="num"><strong>$17.14 / und</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Moldura para Escaleras</strong></td>
+              <td>2.400 × 55 × 18 mm</td>
+              <td>Remate profesional de peldaños y narices de escalera</td>
+              <td class="num"><strong>$27.14 / und</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Barrera de Vapor contra Humedad</strong></td>
+              <td>Rollo / por m²</td>
+              <td>Obligatoria para garantía sobre contrapiso (Área + 5% solapes)</td>
+              <td class="num"><strong>$2.50 / m² (ref.)</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- SECCIÓN 3: OTRAS LÍNEAS DE IMPORTACIÓN Y PROYECTOS    -->
+    <!-- ===================================================== -->
+    <section class="section-block" id="otras-lineas">
+      <div class="section-head">
+        <p class="section-kicker">Importación Directa y Contenedores Consolidados</p>
+        <h2 class="section-title">Otras líneas de revestimientos que manejamos</h2>
+        <p class="section-lead">
+          Además de Deck WPC y Vinil Click SPC, en Decoamis Flooring LLC importamos y consolidamos contenedores con materiales complementarios para proyectos residenciales, comerciales y deportivos.
+        </p>
+        <div class="brand-bar"></div>
+      </div>
+
+      <div class="grid-3">
+        <article class="line-card">
+          <div class="line-header">
+            <h3>Grama Artificial</h3>
+            <span class="model-tag">Residencial &amp; Deportiva</span>
+          </div>
+          <p style="margin:0; font-size:13.5px; color:var(--muted);">
+            Grama paisajística de apariencia natural para jardines, terrazas y áreas recreativas, así como <strong>gramas profesionales para canchas de Fútbol y Pádel</strong>.
+          </p>
+          <a href="contacto.html?interes=Grama+Artificial" class="btn btn-outline btn-sm" style="margin-top:auto;">Solicitar cotización →</a>
+        </article>
+
+        <article class="line-card">
+          <div class="line-header">
+            <h3>Alfombras Modulares</h3>
+            <span class="model-tag">Carpet Tiles 2025</span>
+          </div>
+          <p style="margin:0; font-size:13.5px; color:var(--muted);">
+            Catálogo corporativo de losetas de alfombra de alto tráfico para oficinas, hoteles, salas de conferencia y espacios comerciales de fácil reposición modular.
+          </p>
+          <a href="contacto.html?interes=Alfombras+Modulares" class="btn btn-outline btn-sm" style="margin-top:auto;">Solicitar catálogo →</a>
+        </article>
+
+        <article class="line-card">
+          <div class="line-header">
+            <h3>Wall Panels &amp; Láminas PVC</h3>
+            <span class="model-tag">Paredes &amp; Fachadas</span>
+          </div>
+          <p style="margin:0; font-size:13.5px; color:var(--muted);">
+            Paneles acanalados decorativos (Wall Panels), láminas de PVC tipo mármol o madera, follaje artificial y porcelanato por importación consolidada para obras.
+          </p>
+          <a href="contacto.html?interes=Wall+Panels+y+PVC" class="btn btn-outline btn-sm" style="margin-top:auto;">Consultar disponibilidad →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Banner CTA -->
+    <section class="cta-banner">
+      <div>
+        <h2>¿Ya elegiste tu revestimiento ideal?</h2>
+        <p>Calcula el cómputo métrico exacto y descarga tu presupuesto oficial en PDF, o déjanos tus datos si prefieres atención directa de un asesor.</p>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <a href="cotizador.html" class="btn btn-cyan">Ir a la Calculadora →</a>
+        <a href="contacto.html" class="btn btn-outline-light">Prefiero dejar mis datos</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER OFICIAL ACTUALIZADO ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <img data-brand-logo="negative" src="" alt="Decoamis Flooring" class="footer-logo" />
+        <p style="font-size:12.8px; color:rgba(255,255,255,0.78); max-width:340px;">
+          Soluciones innovadoras y ecológicas en revestimientos de pisos y paredes para espacios residenciales y comerciales desde 2016.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Oficina Caracas</h4>
+        <p><strong>Grupo Decoamis, C.A.</strong> · RIF J-40796459-3</p>
+        <p>Av. Francisco de Miranda con Calle Madrid, C.C. Puerta del Este, Mezzanina, Local 20 (Delux Decoraciones), La California Norte, Caracas - Venezuela (1070)</p>
+        <p>Tel: +58 412 224 11 15 / +58 412 907 33 33</p>
+      </div>
+      <div class="footer-col">
+        <h4>Oficina Miami &amp; Contacto</h4>
+        <p><strong>Decoamis Flooring LLC</strong></p>
+        <p>8532 NW 66th St, Miami, FL 33166</p>
+        <p>WhatsApp: +1 786 749 4819 · ventas@decoamis.com</p>
+        <p>www.decoamis.com · @decoamis_flooring</p>
+      </div>
+    </div>
+    <div class="footer-nav-bar">
+      <span>© Decoamis Flooring · Revestimos tus ideas</span>
+      <div class="footer-links">
+        <a href="index.html">1. Historia</a>
+        <a href="productos.html">2. Productos</a>
+        <a href="cotizador.html">3. Calculadora</a>
+        <a href="contacto.html">4. Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.DECOAMIS_INIT_CHROME('productos');
+
+    // Renderizar paleta real de Deck WPC con las muestras oficiales embebidas
+    const deckColors = [
+      { lineId: 'embossed', line: '3D Super Embossed · 146H25', id: 'teak', name: 'Teak (Teca)', note: 'Tono madera cálida · 146×25 mm × 2.90 m', swatch: window.SWATCHES.deck_teak },
+      { lineId: 'embossed', line: '3D Super Embossed · 146H25', id: 'cream', name: 'Cream', note: 'Arena luminosa · 146×25 mm × 2.90 m', swatch: window.SWATCHES.deck_cream },
+      { lineId: 'hollow', line: 'Línea Hollow · 140H25D', id: 'chocolate', name: 'Chocolate', note: 'Café oscuro elegante · 140×25 mm × 2.90 m', swatch: window.SWATCHES.deck_chocolate },
+      { lineId: 'hollow', line: 'Línea Hollow · 140H25D', id: 'coffee', name: 'Coffee', note: 'Roble medio cálido · 140×25 mm × 2.90 m', swatch: window.SWATCHES.deck_coffee },
+      { lineId: 'hollow', line: 'Línea Hollow · 140H25D', id: 'gris', name: 'Gris (Grey)', note: 'Grafito moderno · 140×25 / 145×20 mm', swatch: window.SWATCHES.deck_gris },
+      { lineId: 'coextrusion', line: 'Co-Extrusión · 138H22', id: 'ancient_wood', name: 'Ancient Wood', note: 'Madera envejecida 360° · 138×22 mm × 2.90 m', swatch: window.SWATCHES.deck_ancient_wood },
+      { lineId: 'coextrusion', line: 'Co-Extrusión · 138H22', id: 'light_walnut', name: 'Light Walnut', note: 'Nogal natural 360° · 138×22 mm × 2.90 m', swatch: window.SWATCHES.deck_light_walnut }
+    ];
+
+    document.getElementById('deckSwatchesGrid').innerHTML = deckColors.map(c => `
+      <article class="swatch-card">
+        <img src="${c.swatch}" alt="Acabado Deck WPC ${c.name}" class="swatch-card-img" />
+        <div class="swatch-card-body">
+          <span class="swatch-card-line">${c.line}</span>
+          <div class="swatch-card-name">${c.name}</div>
+          <div class="swatch-card-note">${c.note}</div>
+          <a href="cotizador.html?sys=deck&line=${c.lineId}&color=${c.id}" class="btn btn-outline btn-sm">Cotizar este color →</a>
+        </div>
+      </article>
+    `).join('');
+
+    // Renderizar paleta real de Sanemma SPC
+    const spcColors = [
+      { id: 'sky', name: 'Sky', note: 'Gris nórdico luminoso · 1220×230×6.5 mm', swatch: window.SWATCHES.spc_sky },
+      { id: 'eden', name: 'Edén', note: 'Roble natural cálido · 1220×230×6.5 mm', swatch: window.SWATCHES.spc_eden },
+      { id: 'sinergia', name: 'Sinergia', note: 'Nogal profundo · 1220×230×6.5 mm', swatch: window.SWATCHES.spc_sinergia },
+      { id: 'armonia', name: 'Armonía', note: 'Arena suave contemporánea · 1220×230×6.5 mm', swatch: window.SWATCHES.spc_armonia },
+      { id: 'oasis', name: 'Oasis', note: 'Gris humo texturizado · 1220×230×6.5 mm', swatch: window.SWATCHES.spc_oasis }
+    ];
+
+    document.getElementById('spcSwatchesGrid').innerHTML = spcColors.map(c => `
+      <article class="swatch-card">
+        <img src="${c.swatch}" alt="Piso Vinil Click SPC Sanemma ${c.name}" class="swatch-card-img" />
+        <div class="swatch-card-body">
+          <span class="swatch-card-line">Sanemma SPC · $37/m²</span>
+          <div class="swatch-card-name">${c.name}</div>
+          <div class="swatch-card-note">${c.note}</div>
+          <a href="cotizador.html?sys=spc&color=${c.id}" class="btn btn-outline btn-sm">Cotizar este diseño →</a>
+        </div>
+      </article>
+    `).join('');
+  </script>
+</body>
+</html>
